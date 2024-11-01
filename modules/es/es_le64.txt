@@ -15,7 +15,7 @@ COMMAND ES CFE_ES_NoopCmd_t LITTLE_ENDIAN ""
 
     ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
 
-    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+    ID_PARAMETER    CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
 
     PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
 
@@ -31,7 +31,7 @@ COMMAND ES CFE_ES_ResetCountersCmd LITTLE_ENDIAN "CFE_ES_ResetCountersCmd comman
 
     ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
 
-    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+    ID_PARAMETER    CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 1 ""  
 
     PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
 
@@ -47,7 +47,7 @@ COMMAND ES CFE_ES_ResetCountersCmd_t LITTLE_ENDIAN "CFE_ES_ResetCountersCmd comm
 
     ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
 
-    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+    ID_PARAMETER    CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 1 ""  
 
     PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
 
@@ -63,7 +63,7 @@ COMMAND ES CFE_ES_ClearSysLogCmd LITTLE_ENDIAN "CFE_ES_ClearSysLogCmd command fo
 
     ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
 
-    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+    ID_PARAMETER    CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 10 ""  
 
     PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
 
@@ -79,7 +79,7 @@ COMMAND ES CFE_ES_ClearSysLogCmd_t LITTLE_ENDIAN "CFE_ES_ClearSysLogCmd command 
 
     ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
 
-    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+    ID_PARAMETER    CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 10 ""  
 
     PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
 

@@ -61,7 +61,7 @@ typedef struct CFE_ES_NoopCmd_t
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_NOOP_CC
+    * @const Sec.FunctionCode CFE_ES_NOOP_CC
     */
     CFE_MSG_CommandHeader_t CommandHeader; 
 } CFE_ES_NoopCmd_t;
@@ -75,7 +75,7 @@ typedef struct CFE_ES_ResetCountersCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_RESET_COUNTERS_CC
+    * @const Sec.FunctionCode CFE_ES_RESET_COUNTERS_CC
     */
     CFE_MSG_CommandHeader_t CommandHeader;
     
@@ -90,7 +90,7 @@ typedef struct CFE_ES_ClearSysLogCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_CLEAR_SYS_LOG_CC
+    * @const Sec.FunctionCode CFE_ES_CLEAR_SYS_LOG_CC
     */
     CFE_MSG_CommandHeader_t CommandHeader;
 } CFE_ES_ClearSysLogCmd_t;
@@ -103,7 +103,7 @@ typedef struct CFE_ES_ClearERLogCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_CLEAR_ER_LOG_CC
+    * @const Sec.FunctionCode CFE_ES_CLEAR_ER_LOG_CC
     */
     CFE_MSG_CommandHeader_t CommandHeader; /**< \brief Command header */
 } CFE_ES_ClearERLogCmd_t;
@@ -117,7 +117,7 @@ typedef struct CFE_ES_ResetPRCountCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_RESET_PR_COUNT_CC
+    * @const Sec.FunctionCode CFE_ES_RESET_PR_COUNT_CC
     */
     CFE_MSG_CommandHeader_t CommandHeader; /**< \brief Command header */
 } CFE_ES_ResetPRCountCmd_t;
@@ -143,7 +143,7 @@ typedef struct CFE_ES_RestartCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_RESTART_CC
+    * @const Sec.FunctionCode CFE_ES_RESTART_CC
     */
     CFE_MSG_CommandHeader_t     CommandHeader; /**< \brief Command header */
     CFE_ES_RestartCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -159,7 +159,7 @@ typedef struct CFE_ES_FileNameCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode -1
+    * @const Sec.FunctionCode -1
     */
     CFE_MSG_CommandHeader_t      CommandHeader; /**< \brief Command header */
     CFE_ES_FileNameCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -175,7 +175,7 @@ typedef struct CFE_ES_QueryAllCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_QUERY_ALL_CC
+    * @const Sec.FunctionCode CFE_ES_QUERY_ALL_CC
     */
     CFE_MSG_CommandHeader_t      CommandHeader; /**< \brief Command header */
     CFE_ES_FileNameCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -189,7 +189,7 @@ typedef struct CFE_ES_QueryAllTasksCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_QUERY_ALL_TASKS_CC
+    * @const Sec.FunctionCode CFE_ES_QUERY_ALL_TASKS_CC
     */
     CFE_MSG_CommandHeader_t      CommandHeader; /**< \brief Command header */
     CFE_ES_FileNameCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -203,7 +203,7 @@ typedef struct CFE_ES_WriteSysLogCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_WRITE_SYS_LOG_CC
+    * @const Sec.FunctionCode CFE_ES_WRITE_SYS_LOG_CC
     */
     CFE_MSG_CommandHeader_t      CommandHeader; /**< \brief Command header */
     CFE_ES_FileNameCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -217,7 +217,7 @@ typedef struct CFE_ES_WriteERLogCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_WRITE_ER_LOG_CC
+    * @const Sec.FunctionCode CFE_ES_WRITE_ER_LOG_CC
     */
     CFE_MSG_CommandHeader_t      CommandHeader; /**< \brief Command header */
     CFE_ES_FileNameCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -231,7 +231,7 @@ typedef struct CFE_ES_OverWriteSysLogCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_OVER_WRITE_SYS_LOG_CC
+    * @const Sec.FunctionCode CFE_ES_OVER_WRITE_SYS_LOG_CC
     */
     CFE_MSG_CommandHeader_t             CommandHeader; /**< \brief Command header */
     CFE_ES_OverWriteSysLogCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -245,7 +245,7 @@ typedef struct CFE_ES_StartApp
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_START_APP_CC
+    * @const Sec.FunctionCode CFE_ES_START_APP_CC
     */
     CFE_MSG_CommandHeader_t      CommandHeader; /**< \brief Command header */
     CFE_ES_StartAppCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -261,7 +261,7 @@ typedef struct CFE_ES_StopAppCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_STOP_APP_CC
+    * @const Sec.FunctionCode CFE_ES_STOP_APP_CC
     */
     CFE_MSG_CommandHeader_t     CommandHeader; /**< \brief Command header */
     CFE_ES_AppNameCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -272,7 +272,7 @@ typedef struct CFE_ES_RestartAppCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_RESTART_APP_CC
+    * @const Sec.FunctionCode CFE_ES_RESTART_APP_CC
     */
     CFE_MSG_CommandHeader_t     CommandHeader; /**< \brief Command header */
     CFE_ES_AppNameCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -283,7 +283,7 @@ typedef struct CFE_ES_QueryOneCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_QUERY_ONE_CC
+    * @const Sec.FunctionCode CFE_ES_QUERY_ONE_CC
     */
     CFE_MSG_CommandHeader_t     CommandHeader; /**< \brief Command header */
     CFE_ES_AppNameCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -297,7 +297,7 @@ typedef struct CFE_ES_ReloadAppCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_RELOAD_APP_CC
+    * @const Sec.FunctionCode CFE_ES_RELOAD_APP_CC
     */
     CFE_MSG_CommandHeader_t       CommandHeader; /**< \brief Command header */
     CFE_ES_AppReloadCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -311,7 +311,7 @@ typedef struct CFE_ES_SetMaxPRCountCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_SET_MAX_PR_COUNT_CC
+    * @const Sec.FunctionCode CFE_ES_SET_MAX_PR_COUNT_CC
     */
     CFE_MSG_CommandHeader_t           CommandHeader; /**< \brief Command header */
     CFE_ES_SetMaxPRCountCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -325,7 +325,7 @@ typedef struct CFE_ES_DeleteCDSCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_DELETE_CDS_CC
+    * @const Sec.FunctionCode CFE_ES_DELETE_CDS_CC
     */
     CFE_MSG_CommandHeader_t       CommandHeader; /**< \brief Command header */
     CFE_ES_DeleteCDSCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -339,7 +339,7 @@ typedef struct CFE_ES_StartPerfDataCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_START_PERF_DATA_CC
+    * @const Sec.FunctionCode CFE_ES_START_PERF_DATA_CC
     */
     CFE_MSG_CommandHeader_t       CommandHeader; /**< \brief Command header */
     CFE_ES_StartPerfCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -353,7 +353,7 @@ typedef struct CFE_ES_StopPerfDataCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_STOP_PERF_DATA_CC
+    * @const Sec.FunctionCode CFE_ES_STOP_PERF_DATA_CC
     */
     CFE_MSG_CommandHeader_t      CommandHeader; /**< \brief Command header */
     CFE_ES_StopPerfCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -367,7 +367,7 @@ typedef struct CFE_ES_SetPerfFilterMaskCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_SET_PERF_FILTER_MASK_CC
+    * @const Sec.FunctionCode CFE_ES_SET_PERF_FILTER_MASK_CC
     */
     CFE_MSG_CommandHeader_t               CommandHeader; /**< \brief Command header */
     CFE_ES_SetPerfFilterMaskCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -381,7 +381,7 @@ typedef struct CFE_ES_SetPerfTriggerMaskCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_SET_PERF_TRIGGER_MASK_CC
+    * @const Sec.FunctionCode CFE_ES_SET_PERF_TRIGGER_MASK_CC
     */
     CFE_MSG_CommandHeader_t             CommandHeader; /**< \brief Command header */
     CFE_ES_SetPerfTrigMaskCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -395,7 +395,7 @@ typedef struct CFE_ES_SendMemPoolStatsCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_SEND_MEM_POOL_STATS_CC
+    * @const Sec.FunctionCode CFE_ES_SEND_MEM_POOL_STATS_CC
     */
     CFE_MSG_CommandHeader_t              CommandHeader; /**< \brief Command header */
     CFE_ES_SendMemPoolStatsCmd_Payload_t Payload;       /**< \brief Command payload */
@@ -409,7 +409,7 @@ typedef struct CFE_ES_DumpCDSRegistryCmd
     /*!
     * @brief  Command header
     * @const Msg.CCSDS.Pri.StreamId CFE_ES_CMD_MID
-    * @const Msg.Sec.FunctionCode CFE_ES_DUMP_CDS_REGISTRY_CC
+    * @const Sec.FunctionCode CFE_ES_DUMP_CDS_REGISTRY_CC
     */
     CFE_MSG_CommandHeader_t             CommandHeader; /**< \brief Command header */
     CFE_ES_DumpCDSRegistryCmd_Payload_t Payload;       /**< \brief Command payload */
