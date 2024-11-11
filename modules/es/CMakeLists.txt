@@ -65,7 +65,7 @@ build_cosomos_defs(
 )
 
 build_py_defs(
-    OUTPUT es_le64.py
+    OUTPUT es_le32.py
     TARGETS es
     LE32
     FILES
@@ -73,4 +73,14 @@ build_py_defs(
     INCLUDE_DIRECTORIES
     ${CMAKE_CURRENT_SOURCE_DIR}/pyclang/overrides # To override ccsds header to use name fields rather than arrays
   
+)
+
+build_py_defs(
+    OUTPUT es_le64.py
+    TARGETS es
+    LE64
+    FILES
+    ${CMAKE_CURRENT_SOURCE_DIR}/config/default_cfe_es_msgstruct.h
+    INCLUDE_DIRECTORIES
+    ${CMAKE_CURRENT_SOURCE_DIR}/pyclang/overrides # To override ccsds header to use name fields rather than arrays
 )
