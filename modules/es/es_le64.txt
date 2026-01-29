@@ -1,0 +1,406 @@
+# Telemetry / Command Definitions file
+
+
+
+
+
+COMMAND ES CFE_ES_NoopCmd_t LITTLE_ENDIAN "" 
+    ID_PARAMETER    CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 6150 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_ResetCountersCmd LITTLE_ENDIAN "CFE_ES_ResetCountersCmd command for ES" 
+    ID_PARAMETER    CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 6150 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 1 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_ResetCountersCmd_t LITTLE_ENDIAN "CFE_ES_ResetCountersCmd command for ES" 
+    ID_PARAMETER    CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 6150 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 1 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_ClearSysLogCmd LITTLE_ENDIAN "CFE_ES_ClearSysLogCmd command for ES" 
+    ID_PARAMETER    CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 6150 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 10 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_ClearSysLogCmd_t LITTLE_ENDIAN "CFE_ES_ClearSysLogCmd command for ES" 
+    ID_PARAMETER    CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 6150 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 10 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_ClearERLogCmd LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_ClearERLogCmd_t LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_ResetPRCountCmd LITTLE_ENDIAN "CFE_ES_ResetPRCountCmd command for ES" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_ResetPRCountCmd_t LITTLE_ENDIAN "CFE_ES_ResetPRCountCmd command for ES" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_SendHkCmd LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_SendHkCmd_t LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 1 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+
+COMMAND ES CFE_ES_RestartCmd LITTLE_ENDIAN "Restart cFE Command" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 3 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadRestarttype                             64  16 UINT  MIN MAX 0 ""  
+        STATE CFE_PSP_RST_TYPE_PROCESSOR     1
+        STATE CFE_PSP_RST_TYPE_POWERON     2
+        STATE CFE_PSP_RST_TYPE_MAX     3
+
+
+
+COMMAND ES CFE_ES_RestartCmd_t LITTLE_ENDIAN "Restart cFE Command" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 3 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadRestarttype                             64  16 UINT  MIN MAX 0 ""  
+        STATE CFE_PSP_RST_TYPE_PROCESSOR     1
+        STATE CFE_PSP_RST_TYPE_POWERON     2
+        STATE CFE_PSP_RST_TYPE_MAX     3
+
+
+
+COMMAND ES CFE_ES_FileNameCmd LITTLE_ENDIAN "Generic file name command" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 65 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadFilename                                64 512 STRING ""  
+
+
+COMMAND ES CFE_ES_FileNameCmd_t LITTLE_ENDIAN "Generic file name command" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 65 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadFilename                                64 512 STRING ""  
+
+
+COMMAND ES CFE_ES_QueryAllCmd LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 65 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadFilename                                64 512 STRING ""  
+
+
+COMMAND ES CFE_ES_QueryAllCmd_t LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 65 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadFilename                                64 512 STRING ""  
+
+
+COMMAND ES CFE_ES_QueryAllTasksCmd LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 65 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadFilename                                64 512 STRING ""  
+
+
+COMMAND ES CFE_ES_QueryAllTasksCmd_t LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 65 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadFilename                                64 512 STRING ""  
+
+
+COMMAND ES CFE_ES_WriteSysLogCmd LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 65 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadFilename                                64 512 STRING ""  
+
+
+COMMAND ES CFE_ES_WriteSysLogCmd_t LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 65 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadFilename                                64 512 STRING ""  
+
+
+COMMAND ES CFE_ES_WriteERLogCmd LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 65 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadFilename                                64 512 STRING ""  
+
+
+COMMAND ES CFE_ES_WriteERLogCmd_t LITTLE_ENDIAN "" 
+    PARAMETER       CommandheaderMsgCcsdsPriStreamid                0  16 UINT  MIN MAX 0 "packet identifier word (stream ID) "  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceFlags  16   2 UINT  MIN MAX 0 "3 = complete packet"  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderMsgCcsdsPriSequenceSequenceCount  18  14 UINT  MIN MAX 0 " Packet Sequence Count"  BIG_ENDIAN 
+
+    ID_PARAMETER    CommandheaderMsgCcsdsPriLength                 32  16 UINT  MIN MAX 65 "The Packet data length. Total number of octets in packet data field - 1"  BIG_ENDIAN 
+
+    ARRAY_PARAMETER CommandheaderMsgByte                            0   8 UINT   48 ""  BIG_ENDIAN 
+
+    PARAMETER       CommandheaderSecFunctioncode                   48   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       CommandheaderSecChecksum                       56   8 UINT  MIN MAX 0 ""  
+
+    PARAMETER       PayloadFilename                                64 512 STRING ""  
+
+

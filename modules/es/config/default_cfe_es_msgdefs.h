@@ -30,7 +30,7 @@
 #include "cfe_mission_cfg.h"
 #include "cfe_es_extern_typedefs.h"
 #include "cfe_es_fcncodes.h"
-
+#include "cfe_psp.h" /* for Reset Types */
 /********************************/
 /* Command Message Data Formats */
 /********************************/
@@ -43,8 +43,10 @@
 **/
 typedef struct CFE_ES_RestartCmd_Payload
 {
-    uint16 RestartType; /**< \brief #CFE_PSP_RST_TYPE_PROCESSOR=Processor Reset
-                             or #CFE_PSP_RST_TYPE_POWERON=Power-On Reset        */
+    /*!
+    * @enum CFE_PSP_RST_TYPES
+    */
+    uint16 RestartType;
 } CFE_ES_RestartCmd_Payload_t;
 
 /**

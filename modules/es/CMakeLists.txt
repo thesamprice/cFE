@@ -49,3 +49,38 @@ cfs_app_check_intf(${DEP}
     cfe_es_platform_cfg.h
     cfe_es_topicids.h
   )
+
+  include(${CMAKE_CURRENT_SOURCE_DIR}/pyclang/cmake/build_python.cmake)
+
+  # Build cosmos defs
+build_cosomos_defs(
+  OUTPUT es_le64.txt
+  TARGETS es # Your cfs app name, defined by aadd_cfe_app(cfsAppName ${APP_SRC_FILES})
+  SYSNAME ES # Cosmos target
+  LE64 # Target system platform options include LE32,LE64,BE32,BE64 Defaults to LE64
+  FILES
+  ${CMAKE_CURRENT_SOURCE_DIR}/config/default_cfe_es_msgstruct.h
+  INCLUDE_DIRECTORIES
+  ${CMAKE_CURRENT_SOURCE_DIR}/pyclang/overrides # To override ccsds header to use name fields rather than arrays
+)
+
+build_py_defs(
+    OUTPUT es_le32.py
+    TARGETS es
+    LE32
+    FILES
+    ${CMAKE_CURRENT_SOURCE_DIR}/config/default_cfe_es_msgstruct.h
+    INCLUDE_DIRECTORIES
+    ${CMAKE_CURRENT_SOURCE_DIR}/pyclang/overrides # To override ccsds header to use name fields rather than arrays
+  
+)
+
+build_py_defs(
+    OUTPUT es_le64.py
+    TARGETS es
+    LE64
+    FILES
+    ${CMAKE_CURRENT_SOURCE_DIR}/config/default_cfe_es_msgstruct.h
+    INCLUDE_DIRECTORIES
+    ${CMAKE_CURRENT_SOURCE_DIR}/pyclang/overrides # To override ccsds header to use name fields rather than arrays
+)
