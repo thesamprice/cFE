@@ -101,6 +101,15 @@ function(add_cfe_app APP_NAME APP_SRC_FILES)
   add_library(${APP_NAME} ${APPTYPE} ${APP_SRC_FILES} ${ARGN})
   target_link_libraries(${APP_NAME} core_api)
 
+  # Platform files (e.g. the RTEMS one) may define extra compile options for
+  # dynamically loaded modules -- such as building them -O2 -flto so the
+  # relocatable link performs whole-module LTO.  Applied per-target here
+  # because loadable modules are the only targets that should get them.
+  if (APPTYPE STREQUAL "MODULE" AND DEFINED RTEMS_MODULE_LTO_FLAGS)
+     separate_arguments(module_lto_opts UNIX_COMMAND "${RTEMS_MODULE_LTO_FLAGS}")
+     target_compile_options(${APP_NAME} PRIVATE ${module_lto_opts})
+  endif()
+
   # If using "local" EDS linkage, then link the app with the EDS library here.
   # Note that the linker will only pull in the compilation unit that actually
   # resolves an undefined symbol, which in this case would be the app-specific

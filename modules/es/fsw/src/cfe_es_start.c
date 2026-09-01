@@ -200,6 +200,18 @@ void CFE_ES_Main(uint32 StartType, uint32 StartSubtype, uint32 ModeId, const cha
     */
     CFE_ES_StartApplications(StartType, StartFilePath);
 
+#ifdef CFE_ES_QEMU_EXIT_AFTER_STARTUP
+    /*
+     * Benchmark hook: every module load (OS_ModuleLoad/dlopen) performed by
+     * CFE_ES_StartApplications has completed at this point.  Signal QEMU's
+     * isa-debug-exit device (must be configured at iobase 0xf4) so a
+     * measurement run ends exactly here.  Without that device this port
+     * write is a no-op and startup continues normally.
+     */
+    CFE_ES_WriteToSysLog("%s: benchmark hook - exiting QEMU after StartApplications\n", __func__);
+    __asm__ volatile("outb %%al, %%dx" ::"a"((unsigned char)0), "d"((unsigned short)0xf4));
+#endif
+
     /*
      * Wait for applications to be in at least "LATE_INIT"
      *
